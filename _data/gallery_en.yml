@@ -1,71 +1,75 @@
+---
 - src: "/assets/images/gallery/luxury-patio-pool.jpg"
-  alt: "Luxury home with granite patio, pool, and grand staircase"
-  caption: "Luxury Patio & Pool"
-
-- src: "/assets/images/gallery/paver-patio-dining.jpg"
-  alt: "Paver patio with outdoor dining area and retaining wall"
-  caption: "Paver Patio & Outdoor Dining"
-
-- src: "/assets/images/gallery/wood-tile-patio.jpg"
-  alt: "Modern wood-look tile patio with white stone border and raised planter"
-  caption: "Wood-Tile Patio"
-
+  alt: Luxury home with granite patio, pool, and grand staircase
+  caption: Luxury Patio & Pool
+  group: paving
 - src: "/assets/images/gallery/pergola-deck.jpg"
-  alt: "Wooden pergola over composite deck"
-  caption: "Pergola & Composite Deck"
-
-- src: "/assets/images/gallery/deck-lawn-planters.jpg"
-  alt: "Backyard with composite deck, lawn, concrete borders, and raised planter boxes"
-  caption: "Multi-Level Backyard Design"
-
-- src: "/assets/images/gallery/flagstone-walkway.jpg"
-  alt: "Flagstone walkway through manicured garden"
-  caption: "Flagstone Garden Walkway"
-
-- src: "/assets/images/gallery/paver-walkway.jpg"
-  alt: "Brick paver walkway along house with landscaping"
-  caption: "Paver Walkway"
-
-- src: "/assets/images/gallery/paver-walkway-fence.jpg"
-  alt: "Paver path between wood fence and house with river rock borders"
-  caption: "Side Yard Paver Path"
-
-- src: "/assets/images/gallery/modern-home-walkway.jpg"
-  alt: "Modern home with concrete walkway and freshly laid sod lawn"
-  caption: "Modern Home Front Yard"
-
+  alt: Wooden pergola over composite deck
+  caption: Pergola & Composite Deck
+  group: decks
 - src: "/assets/images/gallery/retaining-wall-rhododendron.jpg"
-  alt: "Block retaining wall with stone steps and flowering rhododendron"
-  caption: "Retaining Wall & Stone Steps"
-
-- src: "/assets/images/gallery/retaining-wall-plantings.jpg"
-  alt: "Large retaining wall with fresh plantings at luxury home"
-  caption: "Retaining Wall & Plantings"
-
+  alt: Block retaining wall with stone steps and flowering rhododendron
+  caption: Retaining Wall & Stone Steps
+  group: walls
+- src: "/assets/images/gallery/flagstone-walkway.jpg"
+  alt: Flagstone walkway through manicured garden
+  caption: Flagstone Garden Walkway
+  group: paving
 - src: "/assets/images/gallery/putting-green.jpg"
-  alt: "Backyard putting green with artificial turf"
-  caption: "Backyard Putting Green"
-
+  alt: Backyard putting green with artificial turf
+  caption: Backyard Putting Green
+  group: turf
+- src: "/assets/images/gallery/deck-lawn-planters.jpg"
+  alt: Backyard with composite deck, lawn, concrete borders, and raised planter boxes
+  caption: Multi-Level Backyard Design
+  group: landscaping
+- src: "/assets/images/gallery/paver-patio-dining.jpg"
+  alt: Paver patio with outdoor dining area and retaining wall
+  caption: Paver Patio & Outdoor Dining
+  group: paving
+- src: "/assets/images/gallery/wood-tile-patio.jpg"
+  alt: Modern wood-look tile patio with white stone border and raised planter
+  caption: Wood-Tile Patio
+  group: paving
+- src: "/assets/images/gallery/paver-walkway.jpg"
+  alt: Brick paver walkway along house with landscaping
+  caption: Paver Walkway
+  group: paving
+- src: "/assets/images/gallery/paver-walkway-fence.jpg"
+  alt: Paver path between wood fence and house with river rock borders
+  caption: Side Yard Paver Path
+  group: paving
+- src: "/assets/images/gallery/modern-home-walkway.jpg"
+  alt: Modern home with concrete walkway and freshly laid sod lawn
+  caption: Modern Home Front Yard
+  group: landscaping
+- src: "/assets/images/gallery/retaining-wall-plantings.jpg"
+  alt: Large retaining wall with fresh plantings at luxury home
+  caption: Retaining Wall & Plantings
+  group: walls
 - src: "/assets/images/gallery/putting-green-tree.jpg"
-  alt: "Putting green with artificial turf around tree"
-  caption: "Putting Green Installation"
-
+  alt: Putting green with artificial turf around tree
+  caption: Putting Green Installation
+  group: turf
 - src: "/assets/images/gallery/artificial-turf.jpg"
-  alt: "Backyard artificial turf putting green with concrete border"
-  caption: "Artificial Turf"
-
+  alt: Backyard artificial turf putting green with concrete border
+  caption: Artificial Turf
+  group: turf
 - src: "/assets/images/gallery/vegetable-planters.jpg"
-  alt: "Wooden raised vegetable planter boxes on paved patio"
-  caption: "Vegetable Planters"
-
-- src: "/assets/images/gallery/concrete-pour.jpg"
-  alt: "Concrete pour with rebar preparation and cement truck"
-  caption: "Concrete Foundation Pour"
-
+  alt: Wooden raised vegetable planter boxes on paved patio
+  caption: Vegetable Planters
+  group: landscaping
 - src: "/assets/images/gallery/playground-build.jpg"
-  alt: "Commercial playground installation with wooden play structure"
-  caption: "Playground Installation"
-
+  alt: Commercial playground installation with wooden play structure
+  caption: Playground Installation
+  group: exterior
+- src: "/assets/images/gallery/concrete-pour.jpg"
+  alt: Concrete pour with rebar preparation and cement truck
+  caption: Concrete Foundation Pour
+  group: exterior
+  progress: true
 - src: "/assets/images/gallery/wall-construction.jpg"
-  alt: "Block wall construction with workers on site"
-  caption: "Wall Construction in Progress"
+  alt: Block wall construction with workers on site
+  caption: Wall Construction in Progress
+  group: walls
+  progress: true

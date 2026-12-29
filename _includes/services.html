@@ -1,0 +1,20 @@
+<div class="wrap block">
+  <div class="filters">{% for item in services %}<a href="{% if service %}{{ root }}services/{{ item.slug }}/{% else %}#{{ item.slug }}{% endif %}" {% if item.slug == page.service %}aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}</div>
+  {% for item in services %}
+    {% if service and service.slug != item.slug %}{% continue %}{% endif %}
+    <section id="{{ item.slug }}" class="split service">
+      <img src="/assets/images/thumbs/{{ item.image }}.webp" alt="{{ item.category }}" loading="lazy" width="760" height="600">
+      <div>
+        <h2>{% if service %}{% if page.lang == 'zh' %}服务内容{% else %}What we build{% endif %}{% else %}{{ item.category }}{% endif %}</h2>
+        <p>{{ item.description }}</p>{% if service %}<p>{{ item.detail }}</p>{% endif %}
+        <ul>{% for task in item.items %}<li>{{ task }}</li>{% endfor %}</ul>
+        {% if service %}
+          <a class="button" href="{{ root }}contact/#estimate">{{ estimate }} {% include icon.html name="arrow" %}</a>
+        {% else %}
+          <a class="text-link" href="{{ root }}services/{{ item.slug }}/">{% if page.lang == 'zh' %}查看详情{% else %}View details{% endif %} {% include icon.html name="arrow" %}</a>
+        {% endif %}
+      </div>
+    </section>
+  {% endfor %}
+</div>
+{% if service %}{% assign gallery = gallery | where: 'group', page.service %}{% if gallery.size > 0 %}{% include gallery.html %}{% endif %}{% endif %}

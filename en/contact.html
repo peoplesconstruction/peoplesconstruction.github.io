@@ -1,71 +1,14 @@
 ---
 layout: page
 title: "Contact Us"
-heading: "Contact Us"
-subtitle: "Get in touch for a free consultation"
 description: "Contact BCCA Peoples Construction LTD for landscaping and construction services in Vancouver BC. Phone, email, and WeChat available."
 lang: en
 nav: contact
 zh_pair: /zh/contact/
+form: https://docs.google.com/forms/d/e/1FAIpQLSfjcgiNAhgkZpx78cm3FJqU3S6aYXB2okE9rGP19McXyCipHw/viewform
+height: 1900
+locale: en
 ---
-
-<section class="section">
-  <div class="container">
-    <div class="contact-grid">
-      <div>
-        <h2>Get in Touch</h2>
-        <p>We'd love to hear about your project.</p>
-
-        <div class="contact-info-item">
-          <div class="icon">📞</div>
-          <div>
-            <h4>Phone</h4>
-            <p>
-              English: <a href="tel:{{ site.data.contact.phone_en }}" onclick="return gtag_report_conversion_call('tel:{{ site.data.contact.phone_en }}');">{{ site.data.contact.phone_en }}</a><br>
-              中文: <a href="tel:{{ site.data.contact.phone_zh }}" onclick="return gtag_report_conversion_call('tel:{{ site.data.contact.phone_zh }}');">{{ site.data.contact.phone_zh }}</a>
-            </p>
-          </div>
-        </div>
-
-        <div class="contact-info-item">
-          <div class="icon">✉️</div>
-          <div>
-            <h4>Email</h4>
-            <p><a href="mailto:{{ site.data.contact.email }}" onclick="return gtag_report_conversion_email('mailto:{{ site.data.contact.email }}');">{{ site.data.contact.email }}</a></p>
-          </div>
-        </div>
-
-        <div class="contact-info-item">
-          <div class="icon">💬</div>
-          <div>
-            <h4>WeChat</h4>
-            <img src="{{ site.data.contact.wechat_qr }}" alt="WeChat QR Code" class="wechat-qr">
-          </div>
-        </div>
-
-        <div class="contact-info-item">
-          <div class="icon">📍</div>
-          <div>
-            <h4>Service Area</h4>
-            <p>{{ site.data.contact.service_area }}</p>
-          </div>
-        </div>
-
-      </div>
-
-      <div class="contact-form-section">
-        <iframe id="contact-form-iframe"
-                class="contact-form-iframe"
-                src="https://docs.google.com/forms/d/e/1FAIpQLSfjcgiNAhgkZpx78cm3FJqU3S6aYXB2okE9rGP19McXyCipHw/viewform?embedded=true&hl=en"
-                height="1733"
-                title="Request a Free Estimate"
-                loading="lazy">Loading…</iframe>
-      </div>
-
-    </div>
-  </div>
-</section>
-
 <!-- Event snippet for Contact conversion page -->
 <script>
   gtag('event', 'conversion', {

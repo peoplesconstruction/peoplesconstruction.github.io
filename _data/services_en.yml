@@ -1,51 +1,55 @@
-- category: "Landscaping & Garden Design"
-  image: "/assets/images/services/landscaping.jpg"
-  description: "Transform your outdoor space with professional landscape design and installation services."
-  items:
-    - "Landscape design & installation"
-    - "Garden bed creation & planting"
-    - "Sod installation"
-    - "Irrigation & sprinkler systems"
-    - "Drainage solutions"
-    - "Yard grading & leveling"
+- slug: "landscaping"
+  category: "Garden design & landscaping"
+  label: Landscaping
+  image: "landscaping"
+  description: "Plan a garden around the way you use your yard, from the path to your front door to the beds you tend each spring."
+  detail: "We shape the ground, plan where water will drain and install irrigation before laying sod and planting beds. We also build raised planters and maintain existing gardens."
+  items: ["Garden beds & planting","Sod installation","Irrigation & sprinklers","Drainage & grading","Garden maintenance"]
 
-- category: "Hardscaping & Masonry"
-  image: "/assets/images/services/hardscaping.jpg"
-  description: "Durable, beautiful hardscape features built with quality materials and expert craftsmanship."
-  items:
-    - "Paving stone & interlock driveways"
-    - "Natural stone patios"
-    - "Retaining walls"
-    - "Garden walls & borders"
-    - "Walkways & pathways"
-    - "Steps & staircases"
+- slug: "paving"
+  category: "Patios, paths & driveways"
+  label: Paving
+  image: "hardscaping"
+  description: "Connect your home and garden with a stone path, a paved driveway or a patio with room for the whole table."
+  detail: "A narrow side yard and a wide driveway call for different layouts. We design paving around the space available, the way you move through it and the materials already on your property."
+  items: ["Interlocking driveways","Natural stone patios","Garden paths","Paver walkways"]
 
-- category: "Outdoor Living"
-  image: "/assets/images/services/outdoor-living.jpg"
-  description: "Create the perfect outdoor living space for entertaining, relaxing, and enjoying nature."
-  items:
-    - "Custom deck building (wood & composite)"
-    - "Pergolas & gazebos"
-    - "Outdoor kitchens & BBQ areas"
-    - "Patio covers & shade structures"
-    - "Outdoor lighting & landscape lighting"
+- slug: "walls"
+  category: "Retaining walls & steps"
+  label: Walls
+  image: "retaining-wall-rhododendron"
+  description: "Make a sloping backyard easier to use with level planting areas, garden walls and steps between terraces."
+  detail: "We build walls along garden beds and across changes in elevation. Stone steps can connect a lower patio to an upper lawn while borders keep planting areas separate from paths."
+  items: ["Block retaining walls","Garden walls","Stone steps","Planting borders"]
 
-- category: "Fencing & Privacy"
-  image: "/assets/images/services/fencing.jpg"
-  description: "Enhance your property's security and curb appeal with professionally installed fencing."
-  items:
-    - "Wood fencing"
-    - "Composite fencing"
-    - "Gates & entries"
-    - "Privacy screens"
-    - "Lattice & trellis work"
+- slug: "decks"
+  category: "Decks & outdoor living"
+  label: Decks
+  image: "outdoor-living"
+  description: "Turn the space outside your door into a place to cook, gather or sit in the shade."
+  detail: "We build wood and composite decks, pergolas and covered patios. Outdoor kitchens, lighting and fire features can extend the hours you enjoy your yard."
+  items: ["Wood & composite decks","Pergolas & gazebos","Outdoor kitchens & BBQs","Patio covers","Landscape lighting","Fire features"]
 
-- category: "Exterior & Property"
-  image: "/assets/images/services/exterior.jpg"
-  description: "Complete exterior and property services to keep your property looking its best year-round."
-  items:
-    - "Concrete work (sidewalks, pads, foundations)"
-    - "Excavation & demolition"
-    - "Snow removal (seasonal)"
-    - "Pressure washing"
-    - "And more..."
+- slug: "turf"
+  category: "Artificial turf & putting greens"
+  label: Turf
+  image: "putting-green-tree"
+  description: "Create a backyard practice green or a lawn that stays green without mowing."
+  detail: "We fit artificial turf around trees, planting beds and paved edges. For a putting green, the layout can follow the shape of your yard and leave space for existing paths."
+  items: ["Synthetic lawns","Backyard putting greens","Custom edging"]
+
+- slug: "fencing"
+  category: "Fences & gates"
+  label: Fencing
+  image: "fencing"
+  description: "Add privacy to a deck, define the garden boundary or create a welcoming side entrance."
+  detail: "We install wood and composite fences with gates sized for everyday access. A screen or trellis can give a seating area privacy without enclosing the entire yard."
+  items: ["Wood & composite fencing","Custom gates","Privacy screens","Lattice & trellises"]
+
+- slug: "exterior"
+  category: "Concrete & exterior work"
+  label: Exterior
+  image: "exterior"
+  description: "Prepare the site for a new build or look after an existing property through the seasons."
+  detail: "Our exterior work ranges from excavation and demolition to concrete pads, foundations and sidewalks. We also offer pressure washing and seasonal snow removal."
+  items: ["Concrete pads & foundations","Sidewalks","Excavation & demolition","Pressure washing","Seasonal snow removal"]

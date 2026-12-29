@@ -1,6 +1,6 @@
 title: BCCA Peoples Construction LTD
 description: "Quality Landscaping & Construction Since 2009 - Serving Greater Vancouver"
-url: "https://www.peoplesconstructionltd.com"
+url: "https://peoplesconstructionltd.com"
 baseurl: ""
 
 permalink: pretty
@@ -18,6 +18,9 @@ defaults:
       lang_name: "中文"
 
 exclude:
+  - vendor/
+  - scripts/
+  - CLAUDE.md
   - Gemfile
   - Gemfile.lock
   - README.md

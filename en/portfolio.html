@@ -1,25 +1,9 @@
 ---
 layout: page
-title: "Our Work"
-heading: "Our Work"
-subtitle: "Browse photos of our completed projects across Greater Vancouver"
-description: "Photo gallery of landscaping and construction work by BCCA Peoples Construction LTD in Vancouver BC."
+title: "Greater Vancouver landscaping projects"
+description: "See our work up close, from garden paths and stone patios to custom decks and backyard putting greens."
 lang: en
 nav: portfolio
+photo: luxury-patio-pool
 zh_pair: /zh/portfolio/
 ---
-
-<section class="section">
-  <div class="container">
-    <div class="gallery-grid">
-      {% for photo in site.data.gallery_en %}
-      <figure class="gallery-item">
-        <img src="{{ photo.src }}" alt="{{ photo.alt }}" loading="lazy">
-        <figcaption>
-          <span>{{ photo.caption }}</span>
-        </figcaption>
-      </figure>
-      {% endfor %}
-    </div>
-  </div>
-</section>

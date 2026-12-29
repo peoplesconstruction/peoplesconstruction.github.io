@@ -1,0 +1,38 @@
+<section class="hero">
+  <img id="scene" src="/assets/images/home/hero.webp" srcset="/assets/images/thumbs/hero.webp 760w, /assets/images/home/hero.webp 1600w" sizes="100vw" width="1600" height="899" fetchpriority="high" alt="">
+  <div class="wrap">
+    <p class="eyebrow">{% if page.lang == 'zh' %}加拿大 · 大温地区{% else %}Greater Vancouver, BC{% endif %}</p>
+    <h1>{% if page.lang == 'zh' %}园林绿化与<br>户外工程{% else %}Landscaping &amp;<br><em>Outdoor</em> Construction{% endif %}</h1>
+    <p class="intro">{% if page.lang == 'zh' %}从石材露台到后院高尔夫果岭，为住宅与商业客户提供庭院设计和施工服务。{% else %}From stone patios to backyard putting greens, we design and build outdoor spaces for homes and businesses.{% endif %}</p>
+    <div class="actions"><a class="button light" href="{{ root }}contact/#estimate">{{ estimate }} {% include icon.html name="arrow" %}</a>
+      <a class="button outline" href="{{ root }}portfolio/">{% if page.lang == 'zh' %}浏览工程案例{% else %}Explore our work{% endif %}</a></div>
+    <div class="slider">
+      <span aria-live="polite" id="scene-title">{% if page.lang == 'zh' %}后院高尔夫果岭{% else %}Backyard putting green{% endif %}</span>
+      <button class="prev" aria-label="{% if page.lang == 'zh' %}上一张{% else %}Previous photo{% endif %}">{% include icon.html name="arrow" %}</button>
+      <button class="next" aria-label="{% if page.lang == 'zh' %}下一张{% else %}Next photo{% endif %}">{% include icon.html name="arrow" %}</button>
+      {% for photo in gallery limit:2 %}<template data-src="{{ photo.src | replace: '.jpg', '.webp' }}">{{ photo.caption }}</template>{% endfor %}
+    </div>
+  </div>
+</section>
+<div class="facts"><div class="wrap">
+  <div>{% include icon.html name="calendar" %}<span>{% if page.lang == 'zh' %}成立于{% else %}Established{% endif %} <strong>2009</strong></span></div>
+  <div>{% include icon.html name="layers" %}<span><strong>500+</strong> {% if page.lang == 'zh' %}项工程完工{% else %}projects completed{% endif %}</span></div>
+  <div>{% include icon.html name="chat" %}<span>{% if page.lang == 'zh' %}中英文服务{% else %}English & 中文{% endif %}</span></div>
+  <div>{% include icon.html name="pin" %}<span>{% if page.lang == 'zh' %}本地经营{% else %}Locally owned{% endif %}</span></div>
+</div></div>
+{% include gallery.html %}
+<section class="tint"><div class="wrap block">
+  <div class="row"><h2>{% if page.lang == 'zh' %}服务项目{% else %}Our services{% endif %}</h2><a class="text-link" href="{{ root }}services/">{% if page.lang == 'zh' %}全部服务{% else %}All services{% endif %} {% include icon.html name="arrow" %}</a></div>
+  <div class="cards">{% for item in services %}
+    <a href="{{ root }}services/{{ item.slug }}/">{% include icon.html name=item.slug %}<h3>{{ item.category }}</h3><p>{{ item.description }}</p>{% include icon.html name="arrow" %}</a>
+{% endfor %}
+  <a class="consult" href="{{ root }}contact/#estimate">
+    {% include icon.html name="chat" %}
+    <h3>{% if page.lang == 'zh' %}想一起规划？{% else %}Several projects in mind?{% endif %}</h3>
+    <p>{% if page.lang == 'zh' %}告诉我们您的庭院改造计划，预约免费咨询。{% else %}Tell us about your plans for the whole yard in a free consultation.{% endif %}</p>
+    {% include icon.html name="arrow" %}
+  </a>
+</div>
+
+</div></section>
+{% include story.html %}
