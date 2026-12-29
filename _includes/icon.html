@@ -1,0 +1,21 @@
+<svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" aria-hidden="true">
+  {% case include.name %}
+  {% when 'arrow' %}<path d="M3 12h18m-7-7 7 7-7 7"/>
+  {% when 'menu' %}<path d="M2 6h20M2 12h20M2 18h20"/>
+  {% when 'globe' %}<path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2q-9 10 0 20 9-10 0-20"/>
+  {% when 'phone' %}<path d="M3 3h5l2 5-3 3q2 4 6 6l3-3 5 2v5Q4 22 3 3Z"/>
+  {% when 'pin' %}<path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 0 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/>
+  {% when 'calendar' %}<path d="M3 5h18v16H3zM7 2v6m10-6v6M3 10h18m-13 5 3 3 5-5"/>
+  {% when 'layers' %}<path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/>
+  {% when 'chat' %}<path d="M14 14H8l-5 4V4h14v7M10 14v4h7l4 3V10h-4M7 8h6"/>
+  {% when 'landscaping' %}<path d="M4 21 16 9M6 19Q0 5 21 3q0 20-15 16"/>
+  {% when 'paving' %}<path d="M2 5h20v14H2zM2 12h20M8 5v7m8 0v7"/>
+  {% when 'walls' %}<path d="M2 20h20V4h-7v6H8v5H2z"/>
+  {% when 'decks' %}<path d="M2 6h20M4 3h16v3H4zM6 6v15m12 0V6M6 12l6-6 6 6"/>
+  {% when 'turf' %}<path d="M10 17V2l9 4-9 4M6 14q-10 6 5 7 18 0 7-7"/>
+  {% when 'fencing' %}<path d="M2 21V7l3-4 3 4v14m1 0V7l3-4 3 4v14m1 0V7l3-4 3 4v14M2 12h20M2 17h20"/>
+  {% when 'exterior' %}<path d="m3 10 9-8 9 8v11H3zM9 21V11h6v10"/>
+  {% when 'zoom' %}<path d="M4 10V4h6m4 0h6v6m0 4v6h-6M4 14v6h6"/>
+  {% when 'close' %}<path d="M4 4l16 16M4 20 20 4"/>
+  {% endcase %}
+</svg>

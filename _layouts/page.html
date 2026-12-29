@@ -1,12 +1,30 @@
 ---
 layout: default
 ---
-<div class="page-header">
-  <div class="container">
-    <h1>{{ page.heading | default: page.title }}</h1>
-    {% if page.subtitle %}
-    <p>{{ page.subtitle }}</p>
-    {% endif %}
+{% include context.html %}
+{% if page.service %}
+{% assign service = services | where: 'slug', page.service | first %}
+{% endif %}
+{% unless page.nav == 'home' or page.nav == 'contact' %}
+<section class="banner">
+{% assign banner = page.photo | default: service.image %}
+<img src="/assets/images/thumbs/{{ banner }}.webp"
+     {% if page.photo %}
+     srcset="/assets/images/thumbs/{{ banner }}.webp 760w, /assets/images/gallery/{{ banner }}.webp {% if banner == 'luxury-patio-pool' or banner == 'retaining-wall-plantings' %}1440{% else %}1200{% endif %}w"
+     sizes="100vw"
+     {% endif %}
+     width="760" height="470" alt="">
+  <div class="wrap">
+    {% if service %}<a class="eyebrow" href="{{ root }}services/">{{ services_title }} /</a>{% endif %}
+    <h1>{% case page.nav %}{% when 'services' %}{{ service.category | default: services_title }}{% when 'portfolio' %}{{ projects }}{% when 'about' %}{{ about }}{% endcase %}</h1>
   </div>
-</div>
+</section>
+{% endunless %}
+{% case page.nav %}
+{% when 'home' %}{% include home.html %}
+{% when 'portfolio' %}{% include gallery.html %}
+{% when 'services' %}{% include services.html %}
+{% when 'about' %}{% include story.html %}
+{% when 'contact' %}{% include contact.html %}
+{% endcase %}
 {{ content }}

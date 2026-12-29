@@ -1,71 +1,14 @@
 ---
 layout: page
 title: "联系我们"
-heading: "联系我们"
-subtitle: "联系我们获取免费咨询"
 description: "联系 BCCA Peoples Construction LTD，获取温哥华园林绿化和建筑服务。电话、电子邮件和微信均可联系。"
 lang: zh
 nav: contact
 en_pair: /en/contact/
+form: https://docs.google.com/forms/d/e/1FAIpQLScVNI0lcozfhAlbQTdxtWbhVhRh5TJzRcp8EkuLbxAh5g9NXA/viewform
+height: 1875
+locale: zh-CN
 ---
-
-<section class="section">
-  <div class="container">
-    <div class="contact-grid">
-      <div>
-        <h2>联系我们</h2>
-        <p>我们很乐意了解您的项目需求。</p>
-
-        <div class="contact-info-item">
-          <div class="icon">📞</div>
-          <div>
-            <h4>电话</h4>
-            <p>
-              中文: <a href="tel:{{ site.data.contact.phone_zh }}" onclick="return gtag_report_conversion_call('tel:{{ site.data.contact.phone_zh }}');">{{ site.data.contact.phone_zh }}</a><br>
-              English: <a href="tel:{{ site.data.contact.phone_en }}" onclick="return gtag_report_conversion_call('tel:{{ site.data.contact.phone_en }}');">{{ site.data.contact.phone_en }}</a>
-            </p>
-          </div>
-        </div>
-
-        <div class="contact-info-item">
-          <div class="icon">✉️</div>
-          <div>
-            <h4>电子邮件</h4>
-            <p><a href="mailto:{{ site.data.contact.email }}" onclick="return gtag_report_conversion_email('mailto:{{ site.data.contact.email }}');">{{ site.data.contact.email }}</a></p>
-          </div>
-        </div>
-
-        <div class="contact-info-item">
-          <div class="icon">💬</div>
-          <div>
-            <h4>微信</h4>
-            <img src="{{ site.data.contact.wechat_qr }}" alt="微信二维码" class="wechat-qr">
-          </div>
-        </div>
-
-        <div class="contact-info-item">
-          <div class="icon">📍</div>
-          <div>
-            <h4>服务区域</h4>
-            <p>{{ site.data.contact.service_area }}</p>
-          </div>
-        </div>
-
-      </div>
-
-      <div class="contact-form-section">
-        <iframe id="contact-form-iframe"
-                class="contact-form-iframe"
-                src="https://docs.google.com/forms/d/e/1FAIpQLScVNI0lcozfhAlbQTdxtWbhVhRh5TJzRcp8EkuLbxAh5g9NXA/viewform?embedded=true&hl=zh-CN"
-                height="1875"
-                title="申请免费报价"
-                loading="lazy">加载中…</iframe>
-      </div>
-
-    </div>
-  </div>
-</section>
-
 <!-- Event snippet for Contact conversion page -->
 <script>
   gtag('event', 'conversion', {

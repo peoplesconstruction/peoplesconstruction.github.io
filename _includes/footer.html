@@ -1,69 +1,18 @@
-<div class="cta-banner">
-  <div class="container">
-    {% if page.lang == 'en' %}
-    <h2>Ready to Transform Your Outdoor Space?</h2>
-    <p>Contact us today for a free consultation</p>
-    <a href="/en/contact/" class="btn btn-outline">Get in Touch</a>
-    {% else %}
-    <h2>准备好改造您的户外空间了吗？</h2>
-    <p>立即联系我们，获取免费咨询</p>
-    <a href="/zh/contact/" class="btn btn-outline">联系我们</a>
-    {% endif %}
+{% if page.nav != 'contact' %}
+<section class="invite">
+  <div class="wrap row"><h2>{% if page.lang == 'zh' %}您想怎样改造庭院？{% else %}What do you have in mind?{% endif %}</h2>
+  <a class="button light" href="{{ root }}contact/#estimate">{{ estimate }} {% include icon.html name="arrow" %}</a></div>
+</section>
+{% endif %}
+<footer><div class="wrap">
+  <div class="footer-grid">
+    <div>{% include brand.html %}<p>{% if page.lang == 'zh' %}自2009年起服务大温地区。{% else %}Serving Greater Vancouver since 2009.{% endif %}</p></div>
+    <div class="links"><a href="{{ root }}services/">{{ services_title }}</a><a href="{{ root }}portfolio/">{{ projects }}</a><a href="{{ root }}about/">{{ about }}</a><a href="{{ root }}contact/">{{ contact_title }}</a></div>
+    {% include links.html %}
   </div>
+  <small>© {{ 'now' | date: '%Y' }} {{ site.title }}</small>
+</div></footer>
+<div class="quick">
+  <a data-track="call" href="tel:{% if page.lang == 'zh' %}{{ tel_zh }}{% else %}{{ tel_en }}{% endif %}">{% include icon.html name="phone" %} {% if page.lang == 'zh' %}电话咨询{% else %}Call us{% endif %}</a>
+  <a href="{{ root }}contact/#estimate">{{ estimate }} {% include icon.html name="arrow" %}</a>
 </div>
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <div class="footer-brand">BCCA Peoples Construction LTD</div>
-        {% if page.lang == 'en' %}
-        <p>Quality landscaping and construction services in the Greater Vancouver area since 2009.</p>
-        {% else %}
-        <p>自2009年以来，为大温地区提供优质园林绿化和建筑服务。</p>
-        {% endif %}
-      </div>
-      <div>
-        {% if page.lang == 'en' %}
-        <h4>Quick Links</h4>
-        <div class="footer-links">
-          <a href="/en/">Home</a>
-          <a href="/en/services/">Services</a>
-          <a href="/en/portfolio/">Our Work</a>
-          <a href="/en/about/">About</a>
-          <a href="/en/contact/">Contact</a>
-        </div>
-        {% else %}
-        <h4>快速链接</h4>
-        <div class="footer-links">
-          <a href="/zh/">首页</a>
-          <a href="/zh/services/">服务</a>
-          <a href="/zh/portfolio/">作品</a>
-          <a href="/zh/about/">关于</a>
-          <a href="/zh/contact/">联系</a>
-        </div>
-        {% endif %}
-      </div>
-      <div>
-        {% if page.lang == 'en' %}
-        <h4>Contact</h4>
-        {% else %}
-        <h4>联系方式</h4>
-        {% endif %}
-        <div class="footer-links">
-          {% if page.lang == 'en' %}
-          <span>English: <a href="tel:{{ site.data.contact.phone_en }}" onclick="return gtag_report_conversion_call('tel:{{ site.data.contact.phone_en }}');">{{ site.data.contact.phone_en }}</a></span>
-          <span>中文: <a href="tel:{{ site.data.contact.phone_zh }}" onclick="return gtag_report_conversion_call('tel:{{ site.data.contact.phone_zh }}');">{{ site.data.contact.phone_zh }}</a></span>
-          {% else %}
-          <span>中文: <a href="tel:{{ site.data.contact.phone_zh }}" onclick="return gtag_report_conversion_call('tel:{{ site.data.contact.phone_zh }}');">{{ site.data.contact.phone_zh }}</a></span>
-          <span>English: <a href="tel:{{ site.data.contact.phone_en }}" onclick="return gtag_report_conversion_call('tel:{{ site.data.contact.phone_en }}');">{{ site.data.contact.phone_en }}</a></span>
-          {% endif %}
-          <a href="mailto:{{ site.data.contact.email }}" onclick="return gtag_report_conversion_email('mailto:{{ site.data.contact.email }}');">{{ site.data.contact.email }}</a>
-          <p>{{ site.data.contact.address }}</p>
-        </div>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      &copy; {{ 'now' | date: '%Y' }} BCCA Peoples Construction LTD. All rights reserved.
-    </div>
-  </div>
-</footer>

@@ -1,51 +1,55 @@
-- category: "园林绿化设计"
-  image: "/assets/images/services/landscaping.jpg"
-  description: "专业的园林设计与施工服务，打造您理想的户外空间。"
-  items:
-    - "景观设计与施工"
-    - "花坛建造与种植"
-    - "草皮铺设"
-    - "灌溉与喷淋系统"
-    - "排水解决方案"
-    - "场地平整"
+- slug: "landscaping"
+  category: "园林设计与绿化"
+  label: 园林绿化
+  image: "landscaping"
+  description: "从入户小径到四季花圃，按您的生活习惯规划庭院。"
+  detail: "我们先平整场地，规划排水并铺设灌溉系统，再铺草皮、栽种花木。也可定制高架花池，养护现有花园。"
+  items: ["花坛与种植","草皮铺设","灌溉与喷淋","排水与场地平整","花园养护"]
 
-- category: "硬质景观与砌筑"
-  image: "/assets/images/services/hardscaping.jpg"
-  description: "采用优质材料和精湛工艺，打造耐久美观的硬质景观。"
-  items:
-    - "铺路石与联锁砖车道"
-    - "天然石材露台"
-    - "挡土墙"
-    - "花园墙与边界"
-    - "人行道与小径"
-    - "台阶与楼梯"
+- slug: "paving"
+  category: "露台、步道与车道"
+  label: 地面铺装
+  image: "hardscaping"
+  description: "从石板小径、砖铺车道到能容纳全家聚餐的露台，让室内外自然相连。"
+  detail: "侧院小径和宽阔车道的铺装方式各有不同。我们结合场地大小、通行需求和现有建筑风格，规划铺装布局。"
+  items: ["联锁砖车道","天然石材露台","花园小径","铺砖步道"]
 
-- category: "户外生活空间"
-  image: "/assets/images/services/outdoor-living.jpg"
-  description: "打造完美的户外生活空间，享受娱乐、休闲与自然。"
-  items:
-    - "定制木平台（实木与复合材料）"
-    - "凉亭与花架"
-    - "户外厨房与烧烤区"
-    - "露台遮阳棚"
-    - "户外照明与景观照明"
+- slug: "walls"
+  category: "挡土墙与台阶"
+  label: 挡土墙
+  image: "retaining-wall-rhododendron"
+  description: "用挡土墙、分层花坛和台阶整理坡地，让后院更方便使用。"
+  detail: "我们根据庭院高差和花坛走向砌墙，用石阶连接不同高度的露台与草坪，并以花坛边石分隔步道和种植区。"
+  items: ["砌块挡土墙","花园矮墙","石阶","花坛边石"]
 
-- category: "围栏与隐私"
-  image: "/assets/images/services/fencing.jpg"
-  description: "专业安装围栏，提升物业安全性和美观度。"
-  items:
-    - "木围栏"
-    - "复合材料围栏"
-    - "大门与入口"
-    - "隐私屏风"
-    - "格子架与棚架"
+- slug: "decks"
+  category: "木平台与户外休闲区"
+  label: 木平台
+  image: "outdoor-living"
+  description: "在家门外打造适合下厨、聚会和乘凉的休闲空间。"
+  detail: "我们搭建实木和复合材料平台、凉亭与遮阳棚，并可安装户外厨房、景观照明和户外火炉，让您入夜后也能享受庭院生活。"
+  items: ["实木与复合材料平台","凉亭与花架","户外厨房与烧烤区","露台遮阳棚","庭院照明","户外火炉"]
 
-- category: "外部与物业服务"
-  image: "/assets/images/services/exterior.jpg"
-  description: "全方位的外部和物业服务，让您的物业全年保持最佳状态。"
-  items:
-    - "混凝土工程（人行道、垫层、地基）"
-    - "挖掘与拆除"
-    - "除雪服务（季节性）"
-    - "高压清洗"
-    - "更多服务..."
+- slug: "turf"
+  category: "人造草坪与高尔夫果岭"
+  label: 人造草坪
+  image: "putting-green-tree"
+  description: "在后院打造练习果岭，或铺设免修剪的人造草坪。"
+  detail: "铺设人造草坪时，我们会沿树木、花坛和铺装边缘裁切。练习果岭可依庭院形状布局，并保留原有通道。"
+  items: ["人造草坪","后院练习果岭","定制收边"]
+
+- slug: "fencing"
+  category: "围栏与大门"
+  label: 围栏
+  image: "fencing"
+  description: "用围栏划分庭院边界，为露台增加私密性，或在侧院增设出入口。"
+  detail: "我们安装木质及复合材料围栏，并按通行需要定制院门。局部屏风或格栅也能为休息区遮挡视线，无需围起整个院子。"
+  items: ["木质及复合材料围栏","定制院门","隐私屏风","格栅与棚架"]
+
+- slug: "exterior"
+  category: "混凝土与室外工程"
+  label: 室外工程
+  image: "exterior"
+  description: "从新建工程的场地准备到日常物业维护，提供四季所需的户外服务。"
+  detail: "我们承接开挖、拆除及混凝土地坪、地基和人行道施工，也提供高压清洗和冬季除雪服务。"
+  items: ["混凝土地坪与地基","人行道","土方开挖与拆除","高压清洗","冬季除雪"]

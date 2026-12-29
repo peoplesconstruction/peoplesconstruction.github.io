@@ -1,0 +1,14 @@
+<section class="wrap block contact">
+  <div>
+    <p class="eyebrow">{% if page.lang == 'zh' %}大温地区{% else %}Greater Vancouver{% endif %}</p>
+    <h1>{{ contact_title }}</h1>
+    <p>{% if page.lang == 'zh' %}欢迎用中文或英文介绍您的项目。您可以致电、发送邮件或通过微信联系我们。{% else %}Tell us about your project in English or Chinese. Call, email or send a message on WeChat.{% endif %}</p>
+    {% include links.html %}
+    <details><summary>{% if page.lang == 'zh' %}显示微信二维码{% else %}Show WeChat QR code{% endif %}</summary>
+    <img src="{{ contact.wechat_qr }}" alt="{% if page.lang == 'zh' %}微信二维码{% else %}WeChat QR code{% endif %}" width="200" height="200"></details>
+  </div>
+  <div id="estimate"><h2>{{ estimate }}</h2>
+    <a class="text-link" target="_blank" rel="noopener" href="{{ page.form }}?hl={{ page.locale }}">{% if page.lang == 'zh' %}在新窗口打开表格{% else %}Open form in a new tab{% endif %} {% include icon.html name="arrow" %}</a>
+    <iframe id="contact-form-iframe" src="{{ page.form }}?embedded=true&amp;hl={{ page.locale }}" height="{{ page.height }}" title="{{ estimate }}"></iframe>
+  </div>
+</section>

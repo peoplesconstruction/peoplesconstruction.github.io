@@ -1,25 +1,9 @@
 ---
 layout: page
-title: "作品展示"
-heading: "作品展示"
-subtitle: "浏览我们在大温地区完成的工程照片"
-description: "BCCA Peoples Construction LTD 在温哥华完成的园林绿化和建筑工程照片展示。"
+title: "大温地区园林工程案例"
+description: "浏览花园步道、石材露台、定制木平台及后院高尔夫果岭等工程实景。"
 lang: zh
 nav: portfolio
+photo: luxury-patio-pool
 en_pair: /en/portfolio/
 ---
-
-<section class="section">
-  <div class="container">
-    <div class="gallery-grid">
-      {% for photo in site.data.gallery_zh %}
-      <figure class="gallery-item">
-        <img src="{{ photo.src }}" alt="{{ photo.alt }}" loading="lazy">
-        <figcaption>
-          <span>{{ photo.caption }}</span>
-        </figcaption>
-      </figure>
-      {% endfor %}
-    </div>
-  </div>
-</section>

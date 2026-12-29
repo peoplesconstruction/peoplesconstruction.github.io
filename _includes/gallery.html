@@ -1,0 +1,29 @@
+<section class="wrap block">
+  {% if page.nav == 'portfolio' %}
+    <div class="filters" id="filters">
+      <button data-group="all" aria-pressed="true">{% if page.lang == 'zh' %}全部工程{% else %}All projects{% endif %}</button>
+      {% for item in services %}{% assign matches = gallery | where: 'group', item.slug %}
+        {% if matches.size > 0 %}<button data-group="{{ item.slug }}" aria-pressed="false">{{ item.label }}</button>{% endif %}
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="row"><h2>{% if page.lang == 'zh' %}精选工程{% else %}Featured projects{% endif %}</h2><a class="text-link" href="{{ root }}portfolio/">{% if page.lang == 'zh' %}查看所有工程{% else %}View all projects{% endif %} {% include icon.html name="arrow" %}</a></div>
+  {% endif %}
+  {% if page.nav == 'home' %}{% assign gallery = gallery | slice: 0, 6 %}{% endif %}
+  <div class="gallery {{ page.nav }}">
+    {% for photo in gallery %}
+      {% if photo.progress and progress != true %}{% assign progress = true %}<h2 id="progress">{% if page.lang == 'zh' %}施工现场{% else %}On site{% endif %}</h2>{% endif %}
+      <a class="photo" data-group="{{ photo.group }}" href="{{ photo.src }}" aria-haspopup="dialog">
+        <img src="/assets/images/thumbs/{{ photo.src | split: '/' | last | replace: '.jpg', '.webp' }}" loading="lazy" alt="{{ photo.alt }}" width="760" height="540">
+        <span>{{ photo.caption }} {% include icon.html name="zoom" %}</span>
+      </a>
+    {% endfor %}
+  </div>
+  <dialog aria-labelledby="caption">
+    <button class="close" aria-label="{% if page.lang == 'zh' %}关闭{% else %}Close{% endif %}">{% include icon.html name="close" %}</button>
+    <button class="prev" aria-label="{% if page.lang == 'zh' %}上一张{% else %}Previous photo{% endif %}">{% include icon.html name="arrow" %}</button>
+    <img alt="">
+    <button class="next" aria-label="{% if page.lang == 'zh' %}下一张{% else %}Next photo{% endif %}">{% include icon.html name="arrow" %}</button>
+    <div><span id="caption" aria-live="polite"></span><a href="{{ root }}contact/#estimate">{% if page.lang == 'zh' %}咨询同类工程{% else %}Request a similar project{% endif %}</a></div>
+  </dialog>
+</section>

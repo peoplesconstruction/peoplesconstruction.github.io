@@ -1,0 +1,11 @@
+<section class="wrap block split">
+  <img loading="lazy" src="/assets/images/thumbs/team.webp" alt="{% if page.lang == 'zh' %}施工团队正在住宅旁铺设石阶{% else %}Crew working on stone steps beside a home{% endif %}" width="760" height="760">
+  <div><p class="eyebrow">{{ about }}</p>
+    <h2>{% if page.lang == 'zh' %}扎根大温，始于2009年{% else %}Local roots since 2009{% endif %}</h2>
+    <p>{% if page.lang == 'zh' %}BCCA Peoples Construction LTD 从一家小型家庭企业起步。如今，我们的工程遍布大温地区，从狭窄侧院的石板小径，到顺应坡地而建的分层庭院。{% else %}BCCA Peoples Construction LTD began as a small family business. Today our team works across Greater Vancouver, from fitting a path into a narrow side yard to building terraces across a sloping garden.{% endif %}</p>
+    {% if page.nav == 'about' %}<p>{% if page.lang == 'zh' %}我们已为住宅及商业客户完成500多个项目。施工遵循当地市政要求，并注重保护现场及周边环境。{% else %}Our team has completed more than 500 projects for homeowners and businesses. We work to municipal requirements and take care of your property during construction.{% endif %}</p>{% endif %}
+    <h3>{% if page.lang == 'zh' %}为什么选择我们？{% else %}Why work with us?{% endif %}</h3>
+    <p>{% if page.lang == 'zh' %}您可用中文或英文沟通设计方案，免费获取详细估价。绿化、石材铺装和户外施工由同一团队完成。{% else %}Discuss the design in English or Chinese, get a detailed estimate at no charge and work with one team for planting, stonework and construction.{% endif %}</p>
+    {% if page.nav == 'home' %}<a class="text-link" href="{{ root }}about/">{{ about }} {% include icon.html name="arrow" %}</a>{% else %}<a class="text-link" href="{{ root }}portfolio/">{{ projects }} {% include icon.html name="arrow" %}</a>{% endif %}
+  </div>
+</section>

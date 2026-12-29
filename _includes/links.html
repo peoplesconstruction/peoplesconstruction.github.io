@@ -1,0 +1,6 @@
+<div class="links">
+  {% capture english %}<a data-track="call" href="tel:{{ tel_en }}">English &nbsp; {{ contact.phone_en }}</a>{% endcapture %}
+  {% capture chinese %}<a data-track="call" href="tel:{{ tel_zh }}">中文 &nbsp; {{ contact.phone_zh }}</a>{% endcapture %}
+  {% if page.lang == 'zh' %}{{ chinese }}{{ english }}{% else %}{{ english }}{{ chinese }}{% endif %}
+  <a data-track="email" href="mailto:{{ contact.email }}">{{ contact.email }}</a>
+</div>

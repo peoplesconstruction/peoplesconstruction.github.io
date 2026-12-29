@@ -1,0 +1,13 @@
+{% assign service_key = 'services_' | append: page.lang %}
+{% assign services = site.data[service_key] %}
+{% assign gallery_key = 'gallery_' | append: page.lang %}
+{% assign gallery = site.data[gallery_key] %}
+{% assign contact = site.data.contact %}
+{% capture root %}/{{ page.lang }}/{% endcapture %}
+{% capture estimate %}{% if page.lang == 'zh' %}免费估价{% else %}Get a free estimate{% endif %}{% endcapture %}
+{% capture projects %}{% if page.lang == 'zh' %}工程案例{% else %}Our work{% endif %}{% endcapture %}
+{% capture services_title %}{% if page.lang == 'zh' %}服务项目{% else %}Services{% endif %}{% endcapture %}
+{% capture about %}{% if page.lang == 'zh' %}关于我们{% else %}About us{% endif %}{% endcapture %}
+{% capture contact_title %}{% if page.lang == 'zh' %}联系我们{% else %}Contact{% endif %}{% endcapture %}
+{% assign tel_en = contact.phone_en | remove: '(' | remove: ')' | remove: ' ' | remove: '-' | prepend: '+1' %}
+{% assign tel_zh = contact.phone_zh | remove: '(' | remove: ')' | remove: ' ' | remove: '-' | prepend: '+1' %}
